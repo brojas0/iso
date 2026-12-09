@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup><PackageReference Include="MySqlConnector" Version="2.3.7" /></ItemGroup>
+  <ItemGroup><None Update="conexion.txt" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
+  <ItemGroup>
+    <Compile Update="Presentation\IUPrincipal.cs;Presentation\IULogin.cs;Presentation\IURegistro.cs;Presentation\IUCatalogo.cs;Presentation\IURevision.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Presentation\IUPrincipal.Designer.cs"><DependentUpon>IUPrincipal.cs</DependentUpon></Compile>
+    <Compile Update="Presentation\IULogin.Designer.cs"><DependentUpon>IULogin.cs</DependentUpon></Compile>
+    <Compile Update="Presentation\IURegistro.Designer.cs"><DependentUpon>IURegistro.cs</DependentUpon></Compile>
+    <Compile Update="Presentation\IUCatalogo.Designer.cs"><DependentUpon>IUCatalogo.cs</DependentUpon></Compile>
+    <Compile Update="Presentation\IURevision.Designer.cs"><DependentUpon>IURevision.cs</DependentUpon></Compile>
+  </ItemGroup>
+</Project>

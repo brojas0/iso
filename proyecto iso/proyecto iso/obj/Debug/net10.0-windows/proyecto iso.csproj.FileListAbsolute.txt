@@ -1,0 +1,32 @@
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\obj\Debug\net10.0-windows\proyecto iso.csproj.AssemblyReference.cache
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\obj\Debug\net10.0-windows\proyecto iso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\obj\Debug\net10.0-windows\proyecto iso.AssemblyInfoInputs.cache
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\obj\Debug\net10.0-windows\proyecto iso.AssemblyInfo.cs
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\obj\Debug\net10.0-windows\proyecto iso.csproj.CoreCompileInputs.cache
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\proyecto iso.exe
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\proyecto iso.deps.json
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\proyecto iso.runtimeconfig.json
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\proyecto iso.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\proyecto iso.pdb
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\Google.Protobuf.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\MySql.Data.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\MySqlConnector.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\ZstdSharp.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\obj\Debug\net10.0-windows\proyecto.40D961BA.Up2Date
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\obj\Debug\net10.0-windows\proyecto iso.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\obj\Debug\net10.0-windows\refint\proyecto iso.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\obj\Debug\net10.0-windows\proyecto iso.pdb
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\obj\Debug\net10.0-windows\proyecto iso.genruntimeconfig.cache
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\obj\Debug\net10.0-windows\ref\proyecto iso.dll
+C:\Users\Borja\source\repos\proyecto iso\proyecto iso\bin\Debug\net10.0-windows\conexion.txt
